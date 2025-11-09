@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "Say More Here",
+  "version": "1.0.0",
+  "description": "A comment bank tool for writing teachers to manage and organize feedback comments for grading assignments.",
+  "action": {
+    "default_title": "Say More Here"
+  },
+  "side_panel": {
+    "default_path": "popup.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "permissions": [
+    "storage",
+    "sidePanel"
+  ],
+  "author": "SayMoreHere"
+}
